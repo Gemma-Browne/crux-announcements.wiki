@@ -1,1 +1,1 @@
-Welcome to the crux-announcements wiki!
+Welcome to the crux\-announcements wiki!
